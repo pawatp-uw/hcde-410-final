@@ -59,7 +59,7 @@ My total-return calculation matches the *Real Total Return Price* column in Shil
 
 ## How to re-run
 
-1. Use Python 3 and install the packages (plus Jupyter, to open the notebook):
+1. Use Python 3 and install the packages (plus Jupyter, to open the notebook). Tested with Python 3.14.2, pandas 3.0.6, numpy 2.5.4, and matplotlib 3.11.2:
    ```bash
    pip install -r requirements.txt jupyter
    ```
