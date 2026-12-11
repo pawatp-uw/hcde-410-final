@@ -72,3 +72,5 @@ My total-return calculation matches the *Real Total Return Price* column in Shil
 U.S. market only (one of the best-performing markets of the period, so results likely look better than markets in general); monthly *average* prices smooth short-term drops; data before 1957 is reconstructed and was not investable through index funds; no taxes, fees, or trading costs; a one-time investment rather than regular contributions; only the end value is measured, not drops along the way; and the past does not predict the future. See Section 6.3 of the report for the full list.
 
 ## Use of AI
+
+I used Claude to help plan and structure this report before I began writing or analyzing the data. I made all design decisions myself, including how to present the data visually, and used Claude to help write the Python code that produced the graphs and charts. I wrote all of the report’s Markdown content myself. Before submitting, I also used Claude to check my spelling, grammar, and Markdown syntax.
